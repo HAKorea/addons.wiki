@@ -7,5 +7,10 @@
 
 ### 애드온 업데이트
 서브모듈은 특정 커밋(버전)을 가리키고 있음.<br>
-애드온 원본 저장소에 업데이트가 생기면 서브모듈을 업데이트 해준다.
+애드온 원본 저장소에 업데이트가 생기면 서브모듈을 업데이트 해준다.<br><br>
+submoudle 최신 버전으로 교체<br><br>
+
+child 디렉토리에서 submodule들을 개별 업데이트<br>
+`git pull` 명령어 이용 업데이트<br>
+parent내에서 `git submodule foreach git pull origin master` 명령 실행<br>
 
