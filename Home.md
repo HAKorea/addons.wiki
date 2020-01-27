@@ -1,8 +1,8 @@
 애드온은 깃 submodule로 관리중
 
 ### 신규 애드온 추가
-cd addons
-git submodule add https://github.com/{user}/{repo} {localRepoDirName}
+`cd addons`<br>
+`git submodule add https://github.com/{user}/{repo} {localRepoDirName}`
 \# {localRepoDirName}은 {repo} 네임과 동일 이름 부여
 
 ### 애드온 업데이트
