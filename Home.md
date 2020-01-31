@@ -12,5 +12,8 @@ submoudle 최신 버전으로 교체<br><br>
 
 child 디렉토리에서 submodule들을 개별 업데이트<br>
 `git pull` 명령어 이용 업데이트<br>
-parent내에서 `git submodule foreach git pull origin master` 명령 실행<br>
+parent내에서 `git submodule foreach git pull origin master` 명령 실행<br><br>
 
+서브모듈에 subproject ... dirty가 생기면<br>
+git submodule foreach --recursive git checkout .<br>
+하면 수정됨<br>
