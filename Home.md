@@ -1,4 +1,4 @@
-애드온은 깃 submodule로 관리중
+애드온은 깃 subtree로 관리중
 
 ### 신규 애드온 추가
 `git remote add owntracks4hassio https://github.com/zooil/owntracks4hassio`<br>
@@ -8,7 +8,7 @@
 `git subtree pull --prefix=owntracks4hassio owntracks4hassio master`
 
 ***
-####아래는 submodule에 대한 방법
+#### 아래는 submodule에 대한 방법
 `cd addons`<br>
 `git submodule add https://github.com/{user}/{repo} {localRepoDirName}`<br>
 \# {localRepoDirName}은 {repo} 네임과 동일 이름 부여
