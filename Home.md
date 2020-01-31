@@ -17,3 +17,11 @@ parent내에서 `git submodule foreach git pull origin master` 명령 실행<br>
 서브모듈에 `subproject ... dirty`가 생기면<br>
 `git submodule foreach --recursive git checkout .`<br>
 하면 수정됨<br>
+
+서브모듈 삭제<br><br>
+
+`git submodule deinit -f owntracks4hassio`<br>
+
+`rm -rf .git/modules/owntracks4hassio`<br>
+
+`git rm -f owntracks4hassio`<br>
