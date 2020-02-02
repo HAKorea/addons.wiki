@@ -7,6 +7,11 @@
 ### 애드온 개별 업데이트
 `git subtree pull --prefix=owntracks4hassio owntracks4hassio master`
 
+### 애드온 제거
+`git remote remove owntracks4hassio`
+`git remote -v` // 리모트 리스트 보임
+
+
 ***
 #### 아래는 submodule에 대한 방법
 `cd addons`<br>
