@@ -8,7 +8,7 @@
 `git subtree pull --prefix=owntracks4hassio owntracks4hassio master`
 
 ### 애드온 제거
-`git remote remove owntracks4hassio`
+`git remote remove owntracks4hassio`<br>
 `git remote -v` // 리모트 리스트 보임
 
 
