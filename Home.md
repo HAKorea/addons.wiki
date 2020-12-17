@@ -38,3 +38,9 @@ parent내에서 `git submodule foreach git pull origin master` 명령 실행<br>
 `rm -rf .git/modules/owntracks4hassio`<br>
 
 `git rm -f owntracks4hassio`<br>
+
+### addons 디렉토리 내부에서 직접 수정시 에러발생
+`./update.sh 실행시`<br> 
+`Working tree has modifications.  Cannot add.`에러 발생하면<br>
+
+`git reset --hard`로 수정 가능<br>
