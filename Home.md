@@ -14,13 +14,13 @@
 ### 새로운 PC에서 git clone 이후 update.sh 동작 안됨
 새로 서브트리 추가해줘야 함
 아래 스크립트에 애드온 이름만 쓰도록 만듦
-
+```
 $ more ./make_new_pc_setting.sh 
 #!/bin/bash
 
 git remote add $1 https://github.com/zooil/$1
 git subtree add --prefix=$1 $1 master
-
+```
 
 ***
 #### 아래는 submodule에 대한 방법
