@@ -12,7 +12,14 @@
 `git remote -v` // 리모트 리스트 보임
 
 ### 새로운 PC에서 git clone 이후 update.sh 동작 안됨
-새로 서브트리 추가해줘야 함
+```
+fatal: 'wallpad' does not appear to be a git repository
+fatal: 리모트 저장소에서 읽을 수 없습니다
+
+올바른 접근 권한이 있는지, 그리고 저장소가 있는지
+확인하십시오.
+```
+이런 에러가 난다면 새로 서브트리 추가해줘야 함
 아래 스크립트에 애드온 이름만 쓰도록 만듦
 ```
 $ more ./make_new_pc_setting.sh 
