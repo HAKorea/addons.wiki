@@ -29,6 +29,7 @@ git remote add $1 https://github.com/zooil/$1
 git subtree add --prefix=$1 $1 master
 ```
 
+## 최근 신규로 저장소를 만들면 master가 아니라 main 브랜치로 생성된다. 확인할 것!
 ***
 #### 아래는 submodule에 대한 방법
 `cd addons`<br>
