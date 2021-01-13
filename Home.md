@@ -30,6 +30,16 @@ git subtree add --prefix=$1 $1 master
 ```
 
 ## 최근 신규로 저장소를 만들면 master가 아니라 main 브랜치로 생성된다. 확인할 것!
+
+깃의 서브폴더를 넣는 법
+```
+  git remote remove sds_wallpad
+  git remote add sds_wallpad https://github.com/n-andflash/ha_addons/
+  git fetch sds_wallpad
+  git checkout -b sds_wallpad sds_wallpad/master
+  git checkout master
+  git read-tree --prefix=sds_wallpad -u sds_wallpad:sds_wallpad
+```
 ***
 #### 아래는 submodule에 대한 방법
 `cd addons`<br>
